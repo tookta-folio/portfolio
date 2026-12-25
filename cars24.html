@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARS24: Revamping Car Detail Pages for Action</title>
+<meta name="description" content="Case study: redesigning the CARS24 Car Detail Page to increase demand and improve the lead capture conversion rate.">
+<meta name="claude:search" content="UX/UI case study on redesigning a used-car app's Car Detail Page, from research and personas through user stories, wireframes, prototype, usability tests and developer handoff, with A/B test results.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <button class="menu" type="button" aria-label="Menu" aria-expanded="false"><i></i></button>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+      </div>
+    </nav>
+    <div class="row">
+      <div class="c1 s7">
+        <h1>Buy &amp; Sell Used Cars</h1>
+        <p>Improved the UX/UI design of the CARS24 "Car Detail Page" to increase demand and improve the lead capture conversion rate.</p>
+      </div>
+      <div class="c8 s5 device">
+        <img src="images/hero.png" width="360" height="780" alt="Redesigned CARS24 Car Detail Page in the app">
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="stepbar" aria-label="Current design step" hidden>
+  <button type="button" aria-expanded="false"><b>1</b><span>Empathize</span></button>
+  <ol>
+    <li><a href="#empathize"><b>1</b><span>Empathize</span></a></li>
+    <li><a href="#define"><b>2</b><span>Define</span></a></li>
+    <li><a href="#ideate"><b>3</b><span>Ideate</span></a></li>
+    <li><a href="#prototype"><b>4</b><span>Prototype</span></a></li>
+    <li><a href="#usability-test"><b>5</b><span>Usability Test</span></a></li>
+    <li><a href="#dev-handoff"><b>6</b><span>Dev Handoff</span></a></li>
+  </ol>
+</nav>
+
+<main>
+<section class="wrap">
+<div class="row">
+<div class="c1 s6">
+<h3>Overview</h3>
+<h4>Company</h4>
+<p>CARS24 App is the ultimate one-stop expert service for buying, selling, or trading pre-owned vehicles. With a sleek and user-friendly interface, you can quickly browse through our large assortments and find your perfect ride. And with our additional features, you can be confident in your decision before you make the purchase.</p>
+<h4>Goal</h4>
+<p>The goal of the Car Detail Page is to increase demand and improve the lead capture conversion rate.</p>
+</div>
+<div class="c8 s5">
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: White used cars parked under a CARS24 sign"><img src="images/overview.webp" width="840" height="630" loading="lazy" alt="White used cars parked under a CARS24 sign"></button>
+</figure>
+</div>
+</div>
+</section>
+
+<section class="wrap">
+<div class="row">
+<div class="c1 s6">
+<h3>Original UX/UI design</h3>
+<h4>Problem</h4>
+<p>The CARS24 "Car Detail Page" is a critical part of the user journey. It is the first page users see when considering purchasing a car from CARS24. It was not meeting the needs of users. <strong>The information was not presented in a clear and concise way, and it was difficult for users to find the information they were looking for.</strong> This was leading to a decrease in lead capture conversion rate.</p>
+<h4>Solution</h4>
+<p><strong>We implemented a new Car Detail Page design that was optimized to drive higher engagement</strong>, particularly in page elements/sections that correlated with the engagement signature of Test Drive users (TD), as well as the overall demand.</p>
+</div>
+<div class="c7 s6">
+<figure class="proto">
+  <div class="frame" data-embed="https://embed.figma.com/proto/YzgvRz6YytBAqhmN6EIyG7/B2C---CDP-UI-Design?node-id=3497-12674&amp;starting-point-node-id=3497-12674&amp;page-id=1-17&amp;scaling=scale-down&amp;content-scaling=fixed&amp;embed-host=share"><img src="images/prototype-old.webp" width="504" height="1020" loading="lazy" alt="Original Car Detail Page on a phone"></div>
+  <figcaption>The Car Detail Page before redesign</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section class="wrap">
+<h3>Project Challenges</h3>
+<ol><li><strong>Tight Timeline with High-Impact Deliverables</strong><br>The goal was to increase test drive bookings and car purchases. I allocated 30 days (3 Discovery Sprints) covering research, design, coordination, testing, and handoff—an aggressive timeline given the Car Detail Page complexity and unpredictable variables like stakeholder reviews and cross-team alignment.
+</li><li><strong>Managing the Team While Hands-On Designing</strong><br>I balanced three roles: UX Manager (team operations), Team Lead (overseeing design quality), and UX/UI Designer (conducting research and design work). As we were forming a new UX/UI team, requiring strong delivery in both management and design execution to establish credibility.
+</li><li><strong>Building Trust and Confidence from First Impression</strong><br>In a competitive marketplace, customers compare platforms before high-value purchases. Unlike daily-use apps, we had one chance to build trust. The challenge was communicating vehicle quality and service reliability to convert first-time visitors in this infrequent, high-stakes purchase journey.
+</li></ol>
+</section>
+
+<section class="wrap">
+<div class="row">
+<div class="c1 s3">
+<h4>Team</h4>
+<p><strong>Product Team</strong></p>
+<ul><li>1 UX/UI Lead <strong>(me)</strong>
+</li><li>2 UX/UI Designers <strong>(including me)</strong>
+</li><li>1 Product Manager
+</li><li>1 Technical Lead
+</li><li>2 Developers
+</li><li>1 Tester
+</li></ul>
+<p><strong>Cross-team</strong></p>
+<ul><li>2 Marketers
+</li><li>1 Sales Representative
+</li><li>1 Data Analyst
+</li><li>5 Customer Care Agents
+</li></ul>
+</div>
+<div class="c4 s3">
+<h4>Tools</h4>
+<ul><li>Figma
+</li><li>FigJam
+</li><li>Jira
+</li><li>Google Suite
+</li><li>Slack
+</li></ul>
+</div>
+<div class="c7 s3">
+<h4>Timeline</h4>
+<p><strong>3 Discovery Sprints</strong> (10 days/sprint)</p>
+<ul><li>UX Research: 2 sprints
+</li><li>UI Design: 1 sprint
+</li></ul>
+<p><strong>1.5 Development Sprints</strong></p>
+<ul><li>Coding: 1 sprint
+</li><li>Testing: 0.5 sprints
+</li></ul>
+</div>
+<div class="c10 s3">
+<h4>Workflow Process</h4>
+<ul><li>Empathize
+</li><li>Define
+</li><li>Ideate
+</li><li>Prototype
+</li><li>Usability Test
+</li><li>Dev Handoff
+</li></ul>
+</div>
+</div>
+</section>
+
+<nav class="process wrap" aria-label="Design process">
+  <ol>
+    <li><a href="#empathize"><b>1</b><span>Empathize</span></a></li>
+    <li><a href="#define"><b>2</b><span>Define</span></a></li>
+    <li><a href="#ideate"><b>3</b><span>Ideate</span></a></li>
+    <li><a href="#prototype"><b>4</b><span>Prototype</span></a></li>
+    <li><a href="#usability-test"><b>5</b><span>Usability Test</span></a></li>
+    <li><a href="#dev-handoff"><b>6</b><span>Dev Handoff</span></a></li>
+  </ol>
+</nav>
+
+<h2 class="band" id="empathize">Empathize</h2>
+
+<section class="wrap">
+<p>We conducted Research &amp; Insights to understand customer needs—a critical first step in product development. To satisfy customers and achieve our goals, <strong>we must first understand what they truly need</strong>.</p>
+</section>
+
+<section class="wrap">
+<div class="row">
+<div class="c1 s5">
+<h3>Initial User Story</h3>
+<p>I received the user story from the Product Manager in the Product Discovery backlog, which clearly outlined the objective:</p>
+<p><strong><em>"I am a Product Manager at CARS24 Thailand. I want to improve our Car Detail Page on our app/website to increase demand and improve our lead capture conversion rate."</em></strong></p>
+</div>
+<div class="c7 s6">
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: Jira timeline with the CDP UX research work item"><img src="images/jira-story.webp" width="2856" height="1356" loading="lazy" alt="Jira timeline with the CDP UX research work item"></button>
+  <figcaption>Our product design team works in Agile using Jira to manage and track work.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section class="wrap">
+<h3>Current User Flow</h3>
+<div class="row">
+<div class="c2 s10">
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: User journey flow of the original Car Detail Page"><img src="images/flow-original.webp" width="2880" height="1262" loading="lazy" alt="User journey flow of the original Car Detail Page"></button>
+</figure>
+</div>
+</div>
+</section>
+
+<section class="wrap">
+<h3>User Analysis</h3>
+<p>We set a target to conduct phone interviews with 50 customers about their experience using the Car Detail Page. <strong>We focused on recent buyers (within 30 days of purchase) to capture fresh memories</strong>, since cars aren't frequently purchased and customers rarely return to the app after buying.</p>
+<p>The interviews were brief (3-5 minutes each) to maximize volume while staying efficient. <strong>I prepared a script for the Customer Care team, and 5 agents conducted the calls</strong>, documenting conversations and recording them as backup references.</p>
+<p>We leveraged the Customer Care team rather than conducting interviews ourselves because they're already skilled at customer conversations and fast documentation—perfect for quick interviews. <strong>The collaboration worked seamlessly since we aligned on company OKRs and shared goals, making cross-team support natural.</strong> This allowed me to manage UX/UI resources more efficiently within our tight timeline.</p>
+<p><strong>After 20 interviews, clear patterns emerged</strong>, so we concluded at 30 interviews—gathering sufficient insights while saving time.</p>
+</section>
+
+<section class="wrap">
+<div class="row">
+<div class="c1 s4">
+<h3>Competitive Analysis</h3>
+<p>We (Product Team) organized an online brainstorming session with cross-functional teams—Marketing, Sales, Customer Care and Data—who regularly interact with customers. Together, <strong>we analyzed and compared competitor apps against ours, identifying strengths and weaknesses to inform improvements for CARS24.</strong></p>
+<p>This approach significantly saved research time. By understanding what customers already like and are familiar with—whether from our app or competitors—we avoided redundant user research. <strong>We combined these findings with our customer interview data to develop the final solution.</strong></p>
+</div>
+<div class="c6 s7">
+<figure class="embed">
+  <div class="frame" data-embed="https://embed.figma.com/board/n6VddwQF1qC863UJ66ZdVc/CDP-UX-Research?node-id=2595-10881&amp;embed-host=share"><button class="zoom" type="button" aria-label="Enlarge: FigJam board comparing competitor car detail pages with sticky notes"><img src="images/board-competitive.webp" width="1930" height="1330" loading="lazy" alt="FigJam board comparing competitor car detail pages with sticky notes"></button></div>
+  <figcaption>Our messy (but real) exploration of our main competitors and a summary of our findings</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<h2 class="band" id="define">Define</h2>
+
+<section class="wrap">
+<h3>Overview</h3>
+<p>After understanding the problem (Empathize), we analyzed the data. Given the large volume, manual analysis would take several days. We used ChatGPT to accelerate the process—inputting data into Google Sheets, then having ChatGPT categorize and summarize findings. We then verified accuracy and conducted deeper analysis to ensure our Problem Statement aligned with our Research &amp; Insights.</p>
+<figure class="embed">
+  <div class="frame" data-embed="https://embed.figma.com/board/n6VddwQF1qC863UJ66ZdVc/CDP-UX-Research?node-id=2595-10651&amp;embed-host=share"><button class="zoom" type="button" aria-label="Enlarge: FigJam board of grouped user insights beside a competitor comparison"><img src="images/board-insights.webp" width="1788" height="2000" loading="lazy" alt="FigJam board of grouped user insights beside a competitor comparison"></button></div>
+  <figcaption>We used ChatGPT to group and categorize insights, then my team and I verified the results against our original Research &amp; Insights data to ensure accuracy, completeness, and clarity.</figcaption>
+</figure>
+</section>
+
+<section class="wrap">
+<h3>Personas &amp; User Journey</h3>
+<div class="row">
+<div class="c1 s3">
+<h4>Segmenting Customers by Motivation</h4>
+<p>I focused on two key questions: "Why do they need a used car?" and "What will this car do for them?"</p>
+</div>
+<div class="c4 s9">
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: Customer segments grouped by motivation"><img src="images/segments.webp" width="1858" height="718" loading="lazy" alt="Customer segments grouped by motivation"></button>
+</figure>
+</div>
+</div>
+<h4>Primary Personas</h4>
+<p>Once I identified the main segments, I created detailed personas for each group to help the team better understand and empathize with our customers.</p>
+<div class="gallery">
+  <button class="arrow prev" type="button" aria-label="Previous image">←</button>
+  <div class="slides" tabindex="0">
+    <button class="zoom" type="button" aria-label="Enlarge: Persona: Mr. Somsak, the practical worker and entrepreneur"><img src="images/persona-1.webp" width="1049" height="462" loading="lazy" alt="Persona: Mr. Somsak, the practical worker and entrepreneur"></button>
+    <button class="zoom" type="button" aria-label="Enlarge: Persona: Ms. Ploy, the budget-conscious commuter"><img src="images/persona-2.webp" width="1049" height="462" loading="lazy" alt="Persona: Ms. Ploy, the budget-conscious commuter"></button>
+    <button class="zoom" type="button" aria-label="Enlarge: Persona: Mr. Artid, the upsizer and family man"><img src="images/persona-3.webp" width="1049" height="462" loading="lazy" alt="Persona: Mr. Artid, the upsizer and family man"></button>
+  </div>
+  <button class="arrow next" type="button" aria-label="Next image">→</button>
+  <div class="dots"></div>
+</div>
+</section>
+
+<section class="wrap mid">
+<h3>Problem Statement</h3>
+<div class="row">
+<div class="c1 s3">
+<h4>1. Current State</h4>
+<p>The car detail page was not meeting the needs of users. The information was not presented in a clear and concise way, and it was difficult for users to find the information they were looking for. This was leading to a decrease in the lead capture conversion rate.</p>
+</div>
+<div class="c4 s4">
+<h4>2. User Pain Points</h4>
+<p>We prioritized the following user pain points based on their high impact to our product:</p>
+<ol><li><strong>First Fold:</strong> Users felt frustrated and confused when trying to explore cars on the detail page. They couldn't find the 360 tour to see the car properly, struggled to understand how to book test drives, and got overwhelmed by unclear specifications. The confusing loan calculator made budgeting stressful, and they lost track of cars they were interested in because saving vehicles wasn't intuitive.
+</li><li><strong>Car Overview:</strong> Users saw USP tags with icons and text but couldn't understand what they meant, leaving them confused about the car's key benefits and value proposition.
+</li><li><strong>Features and Specs:</strong> Users felt overwhelmed by dense, text-heavy car feature descriptions that were difficult to scan and understand.
+</li><li><strong>Inspection Report:</strong> Users felt uncertain about the car's condition because inspection information lacked clear standards or criteria to assess quality.
+</li><li><strong>Loan Calculator:</strong> Users felt anxious about financing because they couldn't understand what the process entailed, what their final terms would be, or what documents they needed to provide.
+</li><li><strong>Similar Car Comparison:</strong> Users felt frustrated when they couldn't explore similar cars in depth, seeing only basic specs like mileage and transmission without any way to meaningfully compare options against the current car.
+</li></ol>
+</div>
+<div class="c8 s5">
+<h4>3. Proposed Solution</h4>
+<p>The proposed solution was to update the design of the car detail page to address the pain points identified. The following were some of the specific changes that were implemented:</p>
+<ol><li><strong>First Fold:</strong> Redesigned the first fold section to improve visibility and encourage user interaction.
+</li><li><strong>Car Overview:</strong> Redesigned the car overview section to improve the visual presentation of the car’s Unique Selling Point (USP) tags.
+</li><li><strong>Features and Specs:</strong> Redesigned the features section of the car detail page to communicate information to users more visually and in a more easily digestible format.
+</li><li><strong>Inspection Report:</strong> Redesigned the inspection section of the car detail page to communicate more visually what was within our inspection criteria and checklist, and how good the inspection standards were. This update also allowed for a downloadable version of the inspection report so that both customers and our salespeople could easily access the information.
+</li><li><strong>Loan Calculator:</strong> Redesigned the EMI calculator section of the car detail page to include access to other financing-related information such as the expected financing process users would need to go through when they decided to purchase a car, how they could get their final financing conditions, and what documents they would need to prepare to start the process based on their occupation.
+</li><li><strong>Similar Car Comparison:</strong> Redesigned the similar car comparison table with the latest available information (mileage, transmission) and highlights (discount, single owner, low mileage, newly added) to increase engagement with similar cars and drive more car views.
+</li></ol>
+</div>
+</div>
+</section>
+
+<section class="wrap mid">
+<div class="row">
+<div class="c2 s10">
+<figure class="embed left">
+  <div class="frame" data-embed="https://embed.figma.com/board/n6VddwQF1qC863UJ66ZdVc/CDP-UX-Research?node-id=2595-11413&amp;embed-host=share"><button class="zoom" type="button" aria-label="Enlarge: FigJam board of problem statements for each page section"><img src="images/board-problems.webp" width="2000" height="1277" loading="lazy" alt="FigJam board of problem statements for each page section"></button></div>
+  <figcaption>Here are examples of <strong>high-impact Problem Statements</strong> derived from our User Research &amp; Insights. The Product Manager and I prioritized these for the Design Sprint, managing them through JIRA (details covered in the Ideate Process section).</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<h2 class="band" id="ideate">Ideate</h2>
+
+<section class="wrap">
+<p>After finalizing the Problem Statements, we presented them to stakeholders (Product Director, Marketing Director, and CEO) to get approval for developing 7 features on the Car Details page. The Product Manager and I, as UX/UI Lead, aligned on these as <strong>high-impact priorities</strong>. Our UX Research significantly supported stakeholder decision-making, and we received approval to proceed.</p>
+<p>Below are the new User Stories added to the Discovery Sprint, building upon the initial user story.</p>
+</section>
+
+<section class="wrap mid">
+<h3>User Stories</h3>
+<h4>First Fold</h4>
+<p><strong>As a</strong> potential car buyer, <strong>I want</strong> the first fold of the car detail page to present key information clearly and provide easy access to important actions, <strong>So that</strong> I can quickly understand the car's details, explore it thoroughly, and know how to move forward without feeling frustrated or confused.</p>
+<p><strong>Acceptance Criteria</strong></p>
+<ol><li><strong>Year, make, model, mileage, transmission, and fuel type are displayed prominently</strong> using icons and concise labels in a scannable format
+</li><li><strong>"View 360 Tour" button is clearly visible</strong> and easily discoverable in the first fold
+</li><li><strong>Test drive CTA uses clear, benefit-driven copy</strong> (e.g., "I’M INTERESTED") and is visually prominent
+</li><li><strong>Home and yard test drive options are communicated clearly</strong> without excessive space
+</li><li><strong>Share and Wishlist icons are visible, recognizable</strong>, and use universal symbols (heart for wishlist, share arrow for sharing)
+</li><li><strong>Loan calculator displays clear inputs</strong> and real-time EMI calculations without confusing users
+</li><li>Calculator includes helpful context and <strong>guidance for financing decisions</strong>
+</li></ol>
+<h4>Car Overview</h4>
+<p><strong>As a</strong> potential buyer, I want the car’s Unique Selling Point (USP) tags to be visually intuitive and clear, <strong>so that</strong> I can immediately recognize the car's key benefits and value without confusion.</p>
+<p><strong>Acceptance Criteria</strong></p>
+<ol><li>USP tags use <strong>high-quality, universally recognized icons</strong> that correspond directly to the text.
+</li><li>The visual layout creates a <strong>clear hierarchy</strong> so users notice the most important benefits first.
+</li><li>Tags are <strong>legible and well-spaced</strong> to prevent visual clutter.
+</li></ol>
+<h4>Features &amp; Specs</h4>
+<p><strong>As a</strong> potential buyer, <strong>I want</strong> the features section of the car detail page to display information visually and clearly, <strong>so that</strong> I can quickly understand the car's features without confusion.</p>
+<p><strong>Acceptance Criteria</strong></p>
+<ol><li>The features section uses <strong>visual elements</strong> (such as icons, images, or infographics) to communicate features.
+</li><li>The layout adapts well to different screen sizes <strong>(responsive design)</strong>.
+</li><li>Users can <strong>easily identify and interpret</strong> the car's features at a glance.
+</li></ol>
+<h4>Inspection Report</h4>
+<p><strong>As a</strong> potential buyer, <strong>I want</strong> the inspection details to be presented visually and comprehensively, <strong>so that</strong> I can fully trust the quality and standards of the inspection and access the full report easily.</p>
+<p><strong>Acceptance Criteria</strong></p>
+<ol><li>The section visually communicates the <strong>breadth of the inspection checklist</strong> and criteria.
+</li><li>The <strong>quality/standard</strong> of the inspection process is clearly and visually conveyed.
+</li><li>Users can <strong>download the complete inspection report</strong> with a single click.
+</li></ol>
+<h4>EMI/Financing Calculator</h4>
+<p><strong>As a</strong> potential buyer, <strong>I want</strong> the EMI calculator section to provide access to comprehensive financing process information, <strong>so that</strong> I can fully understand the steps, requirements, and documentation needed to secure a loan.</p>
+<p><strong>Acceptance Criteria</strong></p>
+<ol><li>The section includes information on the <strong>expected financing process/steps</strong>.
+</li><li>Information is provided on <strong>how to secure the final financing conditions</strong>.
+</li><li>Users can view a <strong>clear, filterable list of required documents</strong> based on their occupation.
+</li><li>The financing information is <strong>easily accessible</strong> from the EMI calculator view.
+</li></ol>
+<h4>Similar Car Comparison</h4>
+<p><strong>As a potential buyer,</strong> I want to see a detailed comparison table for similar cars featuring key highlights and specs, <strong>so that</strong> I can easily evaluate my options and find the best car for my needs.</p>
+<p><strong>Acceptance Criteria</strong></p>
+<ol><li>The comparison table includes <strong>mileage, transmission, and pricing</strong> for all listed cars.
+</li><li><strong>Key highlights</strong> (e.g., Discount, Single Owner, Low Mileage, Newly Added) are prominently displayed.
+</li><li>The table allows for an <strong>easy "at-a-glance" comparison</strong> between the current car and similar alternatives.
+</li><li>Each car in the table serves as a <strong>functional link</strong> to its specific Car Detail page.
+</li></ol>
+</section>
+
+<section class="wrap">
+<div class="row">
+<div class="c1 s5">
+<p>I kept the Product Manager constantly updated on any proposed ideas or changes, as <strong>I prioritize clear communication and teamwork.</strong> For each User Story, the assigned UX/UI Designer breaks down subtasks and presents the plan to the UX/UI team and Product Manager during the Weekly Sprint Grooming Session to assess feasibility and make adjustments.</p>
+<p>Normally, groomed User Stories are selected during Weekly Sprint Planning based on priority. However, due to this project's high product impact, it was treated as ad-hoc and immediately added to the Sprint without waiting for the planning meeting. <strong>Considering existing Sprint workload, we decided to tackle 2 User Stories in the current Sprint and 4 in subsequent Sprints. This demonstrates the benefit of breaking work into independent stories.</strong></p>
+<p>I also converted the initial User Story into an Epic, with the above User Stories nested within it.</p>
+</div>
+<div class="c6 s7">
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: Jira timeline of the product design team"><img src="images/jira-story.webp" width="2856" height="1356" loading="lazy" alt="Jira timeline of the product design team"></button>
+  <figcaption>Our product design team works in Agile using JIRA to manage and track work, link to Dev Sprints, and share updates with stakeholders.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section class="wrap">
+<h3>User Journey Flow &amp; Wireframe</h3>
+<div class="row">
+<div class="c1 s4">
+<p>Here is the User Flow &amp; Wireframe of the Car Detail Page, <strong>showing the usage sequence to align the team's understanding of the user journey before creating the Prototype</strong>.</p>
+<p>If there are misunderstandings or needed revisions, we address them at this stage without worrying about visual polish. The key is ensuring aligned understanding of the user flow before moving to Prototype.</p>
+<p>This serves as reference documentation and significantly reduces team conflicts in later stages.</p>
+</div>
+<div class="c5 s8">
+<figure class="embed">
+  <div class="frame" data-embed="https://embed.figma.com/board/n6VddwQF1qC863UJ66ZdVc/CDP-UX-Research?node-id=2595-10519&amp;embed-host=share"><button class="zoom" type="button" aria-label="Enlarge: Wireframe and user flow of the Car Detail Page"><img src="images/board-wireframe.webp" width="1293" height="1800" loading="lazy" alt="Wireframe and user flow of the Car Detail Page"></button></div>
+  <figcaption>Showing the usage sequence to align the team's understanding of the user journey before creating the Prototype.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<h2 class="band" id="prototype">Prototype</h2>
+
+<section class="wrap">
+<h3>Final UI Screens</h3>
+<div class="gallery">
+  <button class="arrow prev" type="button" aria-label="Previous image">←</button>
+  <div class="slides" tabindex="0">
+    <button class="zoom" type="button" aria-label="Enlarge: First Fold, original and new design"><img src="images/ui-first-fold.webp" width="2000" height="1132" loading="lazy" alt="First Fold, original and new design"></button>
+    <button class="zoom" type="button" aria-label="Enlarge: Car Overview, original and new design"><img src="images/ui-car-overview.webp" width="2000" height="1132" loading="lazy" alt="Car Overview, original and new design"></button>
+    <button class="zoom" type="button" aria-label="Enlarge: Features and Specs, original and new design"><img src="images/ui-features-specs.webp" width="2000" height="1132" loading="lazy" alt="Features and Specs, original and new design"></button>
+    <button class="zoom" type="button" aria-label="Enlarge: Inspection Report, original and new design"><img src="images/ui-inspection-report.webp" width="2000" height="1132" loading="lazy" alt="Inspection Report, original and new design"></button>
+    <button class="zoom" type="button" aria-label="Enlarge: Loan Calculator, original and new design"><img src="images/ui-loan-calculator.webp" width="2000" height="1132" loading="lazy" alt="Loan Calculator, original and new design"></button>
+    <button class="zoom" type="button" aria-label="Enlarge: Similar Cars, original and new design"><img src="images/ui-similar-cars.webp" width="2000" height="1132" loading="lazy" alt="Similar Cars, original and new design"></button>
+  </div>
+  <button class="arrow next" type="button" aria-label="Next image">→</button>
+  <p>New design implemented. Comparison of original and new UI designs.</p>
+  <div class="dots"></div>
+</div>
+</section>
+
+<section class="wrap mid">
+<div class="row">
+<div class="c1 s3">
+<h3>UI Screens Flow</h3>
+<p>This step is critical for communicating the user flow to everyone. We can't just show final UI screens—<strong>we must create flows showing where users click and where they go next. All conditions and interactions must be annotated (e.g., "Tap 'xxx' button") to clarify what users do at each point and where they navigate.</strong> We never present UI screens as dead communication, as this causes confusion, misunderstanding, and prevents proper handoff—especially to the Developer team.</p>
+</div>
+<div class="c4 s9">
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: Annotated flow between UI screens"><img src="images/ui-screens-flow.webp" width="2159" height="1332" loading="lazy" alt="Annotated flow between UI screens"></button>
+</figure>
+</div>
+</div>
+</section>
+
+<section class="wrap">
+<h3>Clickable Prototype</h3>
+<div class="row">
+<div class="c4 s6">
+<figure class="proto">
+  <div class="frame" data-embed="https://embed.figma.com/proto/YzgvRz6YytBAqhmN6EIyG7/B2C---CDP-UI-Design?node-id=3709-32332&amp;starting-point-node-id=3709-32332&amp;page-id=1-17&amp;scaling=scale-down&amp;content-scaling=fixed&amp;embed-host=share"><img src="images/prototype-new.webp" width="504" height="1020" loading="lazy" alt="Redesigned Car Detail Page prototype on a phone"></div>
+  <figcaption>Clickable Prototype ready for Usability Testing</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section class="wrap">
+<div class="row">
+<div class="c1 s3">
+<h3>Design System</h3>
+<p><strong>We prioritize clear UI Design communication within the UX/UI team and with the Dev team.</strong> We evolved our Design System from component-level only to Atomic Design and Design Tokens, enabling easier modifications, systematic Developer handoff and communication, and Responsive Design support</p>
+</div>
+<div class="c4 s9">
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: CARS24 Thailand design system in Figma"><img src="images/design-system.webp" width="2282" height="1248" loading="lazy" alt="CARS24 Thailand design system in Figma"></button>
+  <figcaption>CARS24 Thailand Design System using Atomic Design and Design Tokens principles</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<h2 class="band" id="usability-test">Usability Test</h2>
+
+<section class="wrap">
+<h3>Overview</h3>
+<p>I conducted user interviews with 7 people <strong>"actively searching for quality, trustworthy used cars."</strong> Initially, leadership didn't approve due to time constraints and potential impact on other teams. However, I negotiated by presenting the pros and cons of conducting versus skipping user interviews:</p>
+<p><strong>Pro:</strong></p>
+<ul><li>Gain user insights to solve problems accurately
+</li><li>Increase confidence that features will succeed
+</li><li>Reduce risk of developing functionality that doesn't meet customer needs
+</li><li>Reduce overall project costs (people, time, budget) across all teams by developing what customers truly want, rather than relying on assumptions or quantitative data only
+</li></ul>
+<p><strong>Con:</strong></p>
+<ul><li>In a tight timeline where every team needs time, user interviews risk delaying UI handoff to Dev, potentially impacting both Discovery and Dev Sprints if deadlines remain unchanged
+</li><li>The UX/UI team was already overwhelmed with other work; conducting interviews would require me to work more hours across multiple roles, potentially reducing overall efficiency—or maintaining quality at the cost of heavier workload
+</li></ul>
+<p><strong>After cross-team discussion, we secured 3 days to interview 7 users—4 online and 3 offline.</strong></p>
+</section>
+
+<section class="wrap">
+<h3>Interview Script &amp; Framework</h3>
+<p>I created an Interview Script and trained the team on <strong>conducting 30-45 minute interviews per person</strong>, offering 500 baht gas vouchers as incentive to encourage quality participation.</p>
+<p><strong>The Interview Script structured our conversations systematically,</strong> with questions aligned to our objectives and user needs. It provided clear documentation for the team and stakeholders, showing each question's purpose and which app areas we aimed to improve<strong>—maintaining quality and traceability throughout.</strong></p>
+<p>Before interviews, we rehearsed to build confidence and prepare for challenges. Each session had 1 interviewer and 2 note-takers. Post-rehearsal, we reviewed interview effectiveness: script adherence, time management, smooth customer interaction, and problem-solving strategies. The team appreciated this preparation<strong>—it increased customer confidence in our work.</strong></p>
+<p><strong>We obtained proper consent from users for video recording and usage.</strong></p>
+<p>I conducted the first 2 interviews as an example for the team and to build their confidence, while they took notes. Then team members took over as interviewers while I switched to note-taking, observing and providing support. Once everyone became proficient with the framework, they could rotate roles independently, allowing me to focus on other work without monitoring every interview.</p>
+<p><strong>Training the team to conduct user interviews independently saved my time for other tasks while building their skills for future projects—benefiting both me and the team. I enjoy contributing to everyone's growth together.</strong></p>
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: Interview script spreadsheet with notes per participant"><img src="images/interviews.webp" width="2880" height="1194" loading="lazy" alt="Interview script spreadsheet with notes per participant"></button>
+  <figcaption>User Interviews—Usability Concept Testing for CDP Revamp</figcaption>
+</figure>
+</section>
+
+<section class="wrap">
+<h3>Usability Test Result</h3>
+<p>The table below shows Usability Test Results from 7 users <strong>"actively searching for quality, trustworthy used cars."</strong></p>
+<div class="row">
+<div class="c3 s8">
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: Usability test results: six areas scored 86 percent, clarity and clickability scored 71 percent"><img src="images/usability-results.webp" width="1446" height="1108" loading="lazy" alt="Usability test results: six areas scored 86 percent, clarity and clickability scored 71 percent"></button>
+</figure>
+</div>
+</div>
+<p>The table below shows CSAT (Customer Satisfaction Score) from 7 users <strong>"actively searching for quality, trustworthy used cars."</strong></p>
+<div class="row">
+<div class="c3 s8">
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: Customer satisfaction score results"><img src="images/csat.webp" width="1462" height="248" loading="lazy" alt="Customer satisfaction score results"></button>
+</figure>
+</div>
+</div>
+<p>We tested with users, iterated UX/UI based on feedback, and reviewed with stakeholders until reaching the final UI ready for Developer handoff (Dev Handoff) to enter Dev Sprint Review, following our Agile Process Framework.</p>
+</section>
+
+<h2 class="band" id="dev-handoff">Dev Handoff</h2>
+
+<section class="wrap">
+<div class="row">
+<div class="c1 s3">
+<h3>Figma</h3>
+<p>To facilitate seamless transition for developers, <strong>we ensured all UI Screens were complete and accurate</strong> by placing UI Design in Figma &gt; Development &gt; <strong>Mark as "&lt;/&gt; Ready for dev"</strong>. We collaborated to ensure all screens were fully prepared for delivery.</p>
+</div>
+<div class="c4 s9">
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: Figma file with screens marked ready for development"><img src="images/handoff-figma.webp" width="2280" height="1348" loading="lazy" alt="Figma file with screens marked ready for development"></button>
+  <figcaption>UI Screen Flow ready for Developer handoff</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section class="wrap">
+<h3>Jira</h3>
+<p>Our Product team works in Agile Framework using JIRA to manage and track UX/UI Designer and PM (Product Manager) work.</p>
+<p><strong>As Manager/Team Lead:</strong> I managed UX/UI Designers on this project, overseeing roadmap, timeline, scope of work, sprint workload, quality, and work impact with the PM (Product Manager). When UI Design met all User Story and Subtask conditions, <strong>the PM and I agreed to mark the User Story status as DONE for handoff to Dev Sprint</strong>. Dev Sprint user stories linked back to Design Sprint for easy reference and smooth collaboration.</p>
+<p><strong>As UX/UI Designer:</strong> I created Subtasks within assigned User Stories to outline all work steps and estimate time as accurately as possible. I also linked UX/UI Design in Figma to JIRA for easy tracking and reference.</p>
+<p>After reviewing UX/UI Design with PM, Designers and Developers, I updated all subtasks in the User Story and marked status as DONE.</p>
+<p>I constantly communicated with PM and Developers about any coding challenges to adjust designs appropriately for our team's technology and resources. I prioritize team communication highly. Even after initial agreements, I continuously check in because unexpected challenges arise constantly. This builds strong team relationships, and <strong>tracking work in Agile using Jira serves this purpose excellently.</strong></p>
+<div class="row">
+<div class="c2 s10">
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: Jira backlog of the product design team"><img src="images/handoff-jira.webp" width="2866" height="1344" loading="lazy" alt="Jira backlog of the product design team"></button>
+  <figcaption>Product Design Team Space on Jira</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<h2 class="band" id="reflections">Reflections</h2>
+
+<section class="wrap">
+<h3>Results &amp; Impact</h3>
+<h4>Summary</h4>
+<div class="stats"><div><strong>46%</strong>Uplift in V2TD (View to Test Drive User)</div><div><strong>18%</strong>Uplift in V2BI (View to Book Initiated User)</div><div><strong>19%</strong>Uplift in BC2TD (Book Confirmation to Test Drive User)</div></div>
+</section>
+
+<section class="wrap mid">
+<div class="row">
+<div class="c2 s10">
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: User journey flow of the redesigned Car Detail Page"><img src="images/flow-redesigned.webp" width="2880" height="1255" loading="lazy" alt="User journey flow of the redesigned Car Detail Page"></button>
+  <figcaption>The redesigned CDP presents key information clearly to increase demand and lead capture conversion</figcaption>
+</figure>
+</div>
+</div>
+<p><strong>New Design Implemented</strong><br>We have implemented a new CDP (Car Detail Page) design that is optimized to drive higher engagement particularly in page elements / sections that correlate with the engagement signature of TD (Test Drive Users), as well as overall demand</p>
+<p><strong>A/B test results</strong><br>Based on 30% variant, 70% control split from December 6th - December 24th of App traffic has the new CDP.</p>
+<ul><li>A/B test results show variant has an uplift in <strong>V2TD</strong> (View to Test Drive User) <strong>by 46%</strong>
+</li><li>The uplift in V2TD (View to Test Drive User) is primarily drawn from variant’s <strong>BC2TD (Book Confirmation to Test Drive User) (+19%)</strong>, and <strong>V2BI (View to Book Initiated User) (+18%)</strong>
+<ul><li><strong>V2BI (View to Book Initiated User) Uplift</strong>: the improved overall engagement have increased demand and moved more users into the BI-stage
+</li><li><strong>BC2TD (Book Confirmation to Test Drive User) Uplift</strong>: higher engagement in the inspection report has driven more bookings with higher confidence and commitment to TD
+</li></ul>
+</li></ul>
+<div class="row">
+<div class="c4 s6">
+<figure>
+  <button class="zoom" type="button" aria-label="Enlarge: A/B test results"><img src="images/ab-test.webp" width="1374" height="760" loading="lazy" alt="A/B test results"></button>
+</figure>
+</div>
+</div>
+<p>We have allotted more traffic to variant to 50% of App traffic, and will be monitoring closely before rolling out 100%</p>
+<h4>User Event Engagement Analysis</h4>
+<div class="gallery">
+  <button class="arrow prev" type="button" aria-label="Previous image">←</button>
+  <div class="slides" tabindex="0">
+    <button class="zoom" type="button" aria-label="Enlarge: Engagement analysis: gallery"><img src="images/engagement-gallery.webp" width="2000" height="1132" loading="lazy" alt="Engagement analysis: gallery"></button>
+    <button class="zoom" type="button" aria-label="Enlarge: Engagement analysis: inspection report"><img src="images/engagement-inspection.webp" width="2000" height="1132" loading="lazy" alt="Engagement analysis: inspection report"></button>
+    <button class="zoom" type="button" aria-label="Enlarge: Engagement analysis: loan calculator"><img src="images/engagement-loan.webp" width="2000" height="1132" loading="lazy" alt="Engagement analysis: loan calculator"></button>
+    <button class="zoom" type="button" aria-label="Enlarge: Engagement analysis: features and specs"><img src="images/engagement-features.webp" width="2000" height="1132" loading="lazy" alt="Engagement analysis: features and specs"></button>
+    <button class="zoom" type="button" aria-label="Enlarge: Engagement analysis: similar cars"><img src="images/engagement-similar.webp" width="2000" height="1132" loading="lazy" alt="Engagement analysis: similar cars"></button>
+  </div>
+  <button class="arrow next" type="button" aria-label="Next image">→</button>
+  <p>User Event Engagement Analysis</p>
+  <div class="dots"></div>
+</div>
+</section>
+
+<section class="wrap">
+<h3>Key Learnings</h3>
+<ul><li><strong>Balancing Speed and Quality:</strong> Delivering an MVP involved strategic trade-offs, focusing on core functionality while ensuring a positive user experience.
+</li><li><strong>Building for Scale Early:</strong> As the team expanded, investing in design systems, documentation, sharing knowledge and clear processes ensured consistency and efficiency.
+</li><li><strong>Bridging Product Design and Business Needs:</strong> Aligning design with business objectives and customer &amp; stakeholders needs was crucial for driving adoption, demonstrating that great design is a powerful growth tool, not just about aesthetics.
+</li><li><strong>Grateful for Team Collaboration on a Challenging Project:</strong> It has been a challenging task regarding the timeline versus the deliverables. Everything was rushed, but continuous communication, team planning, and workflow processes allowed everyone to work smoothly. Even when issues arose, we could always seek clarification. I highly value the relationships within the team, as success is not just about having skilled individuals but also effective communication, constructive feedback, and open discussions. This creates a safe space for everyone.
+</li></ul>
+</section>
+
+<section class="wrap">
+<h3>Next Steps</h3>
+<ul><li>We are moving the test split from 30/70 to 50/50 split (updated by Dec 27th 2023)
+</li><li>We will monitor the 50/50 split period for 2 weeks before increasing the split to 70/30, or 100% rollout if results are conclusive
+</li><li>There are more improvements to be made in the design system of CARS24 - Product Design and team member is expanding. I also see an extension with the use of AI becoming an integral part of the product, and would love to see that come to life!
+</li></ul>
+</section>
+
+<div class="more">
+  <h3>Read more of my case studies</h3>
+  <div>
+    <article>
+      <div class="phone blank">Coming soon</div>
+      <h4>Fresh Market: Redesigned UX/UI Website &amp; App to increase user engagement and Upsell for a food supply chain platform</h4>
+      <p>Role: UX/UI Lead, UX/UI Designer • Company Name: CARS24 THAILAND • Project Type: App</p>
+    </article>
+    <article>
+      <div class="phone blank">Coming soon</div>
+      <h4>Point of Sale (POS): Designed the UX/UI for the POS system, covering sales management and payment processing for the convenience store</h4>
+      <p>Role: UX/UI Designer • Company Name: CJ MORE Project • Type: App</p>
+    </article>
+    <article>
+      <div class="phone blank">Coming soon</div>
+      <h4>Design System: Prioritized clear UI Design communication within the UX/UI team and with the Dev team.</h4>
+    </article>
+  </div>
+</div>
+</main>
+
+<footer class="wrap">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+</footer>
+
+<a class="top" href="#top" aria-label="Back to top">↑</a>
+
+<dialog aria-label="Enlarged image"><img src="data:," alt=""></dialog>
+<script src="script.js"></script>
+</body>
+</html>
