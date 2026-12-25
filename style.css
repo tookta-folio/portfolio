@@ -28,8 +28,10 @@ h4{font-size:24px;line-height:1.35;margin-bottom:20px}
 p{margin:0 0 17px}
 ul,ol{margin:0 0 24px;padding-left:48px}
 li>ul{margin:0}
+.spaced li:not(:last-child){margin-bottom:1.47em}
 strong{font-weight:700}
-p+h4,ul+h4,ol+h4{margin-top:27px}
+p+h4,ul+h4{margin-top:27px}
+ol+h4{margin-top:35px}
 :last-child{margin-bottom:0}
 
 .wrap{width:min(1188px,100% - 252px);margin-inline:auto}
@@ -92,6 +94,7 @@ figcaption{margin-top:20px;font-size:14px;line-height:1.5;font-style:italic;text
 .left figcaption{text-align:left}
 .zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
 .zoom img{width:100%}
+.zoom .crop{aspect-ratio:879/424;object-fit:cover}
 .band{background:var(--lilac);text-align:center;font-weight:700;padding:61px 24px;margin:60px 0 59px;scroll-margin-top:108px}
 .band+section{margin-top:0}
 .frame{position:relative;aspect-ratio:16/9;background:#f5f5f5}
@@ -159,6 +162,8 @@ dialog img{width:100%;height:calc(100dvh - 80px);object-fit:contain}
 .js .fade{opacity:0;transition:opacity .8s}
 .js .fade.seen{opacity:1}
 
+/* One-off gaps, measured from the original design */
+@media(min-width:1001px){[style*="--gap"]{margin-top:var(--gap)!important}}
 @media(max-width:1000px){
   .wrap{width:calc(100% - 96px)}
   main .row{display:block}
