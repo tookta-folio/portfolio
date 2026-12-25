@@ -60,6 +60,9 @@ ol+h4{margin-top:35px}
 .card{display:block;padding:24px;color:inherit;text-decoration:none;transition:background .3s}
 a.card:hover{background:#e4e4e4}
 .card h3{font-size:24px;line-height:1.36;margin:20px 0 12px}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0}
+.tags li{padding:5px 14px;border:1px solid #d5dbff;border-radius:999px;background:var(--lilac);color:var(--ink);font-size:14px;line-height:20px;font-weight:500;white-space:nowrap}
+.card .tags+h3{margin-top:16px}
 .cover{background:var(--grey);aspect-ratio:1;overflow:hidden;position:relative}
 .phone{border:2px solid #fff;border-radius:16%/7.8%;padding:7px;background:var(--grey);aspect-ratio:190/390}
 .phone img{width:100%;height:100%;object-fit:cover;border-radius:14%/6.6%}
@@ -242,5 +245,19 @@ dialog img{width:100%;height:calc(100dvh - 80px);object-fit:contain}
   .stepbar li::before{display:none}
   .stepbar a{display:flex;align-items:center;gap:16px;font-size:16px}
   dialog{padding:12px}
+}
+/* Case study cards: three columns on desktop, image beside text on tablet */
+@media(min-width:1200px){
+  .cards{grid-template-columns:repeat(3,1fr);gap:24px}
+  .card h3{font-size:22px}
+  .cover .blank{font-size:15px}
+}
+@media(min-width:641px) and (max-width:1199px){
+  .cards{grid-template-columns:1fr;gap:0}
+  .card{display:grid;grid-template-columns:2fr 3fr;grid-template-rows:auto auto 1fr;column-gap:32px}
+  .card .cover{grid-row:1/-1;align-self:start}
+  .card>:not(.cover){grid-column:2}
+  .card .tags{margin-top:0}
+  .cover .blank{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
