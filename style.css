@@ -6,7 +6,7 @@
 :root{
   color-scheme:light;
   --ink:#000;
-  --text:#787878;
+  --text:#595959;
   --grey:#ebebeb;
   --lilac:#f1f3ff;
   --line:#e5e5e5;
@@ -165,6 +165,35 @@ dialog img{width:100%;height:calc(100dvh - 80px);object-fit:contain}
 .js .fade{opacity:0;transition:opacity .8s}
 .js .fade.seen{opacity:1}
 
+/* Case study: summary, tables, notes */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:48px;margin:0 0 48px;padding:28px 0;border-block:1px solid var(--line)}
+.facts dt{font:500 16px/1.4 var(--head);color:var(--ink);margin-bottom:6px}
+.facts dd{margin:0}
+.summary h4{margin-bottom:10px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ba img{width:100%}
+.ba figcaption{margin-top:8px;font-style:normal;font-weight:600;font-size:16px;color:var(--ink)}
+.stats strong{white-space:nowrap}
+.stats small{display:block;margin-top:10px;font:400 16px/1.4 var(--body);color:var(--text)}
+.stats .early{background:#fff;box-shadow:inset 0 0 0 1px #bdbdbd}
+.stats+.scroll{margin-top:40px}
+.scroll{overflow-x:auto;margin:24px 0}
+table{width:100%;border-collapse:collapse;text-align:left}
+th,td{padding:16px 24px 16px 0;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font:500 16px/1.4 var(--head);color:var(--ink);border-color:#000}
+tbody th{width:22%;font-weight:600;color:var(--ink)}
+table:not(.ab):not(.ut) td{width:39%}
+.ut td:nth-child(2){white-space:nowrap}
+.note{margin-top:32px;padding:32px;border-radius:12px;background:var(--lilac);color:#444}
+.note h4,.example h4{margin-bottom:12px}
+.example{margin-top:32px;padding:32px;border:1px solid var(--line);border-radius:12px}
+.small{font-size:14px}
+details{margin-top:24px}
+summary{padding:12px 0;color:var(--ink);font-weight:600;cursor:pointer}
+details h4{margin-top:32px}
+p+figure,figure+h4{margin-top:32px}
+p+.gallery{margin-top:40px}
+
 /* One-off gaps, measured from the original design */
 @media(min-width:1001px){[style*="--gap"]{margin-top:var(--gap)!important}}
 @media(max-width:1000px){
@@ -176,6 +205,13 @@ dialog img{width:100%;height:calc(100dvh - 80px);object-fit:contain}
   .process a{font-size:15px}
   .gallery{width:100%;gap:0 20px}
   .more>div{gap:24px}
+}
+@media(max-width:1000px){
+  .facts{grid-template-columns:1fr 1fr;gap:24px 48px}
+  .ba{max-width:560px}
+  .stats{gap:24px}
+  .stats div{padding:24px 12px;font-size:20px}
+  .stats strong{font-size:36px}
 }
 @media(max-width:991px){
   .top{width:48px;height:48px;right:20px}
@@ -228,6 +264,15 @@ dialog img{width:100%;height:calc(100dvh - 80px);object-fit:contain}
   .arrow{display:none}
   .dots{width:max-content;margin-inline:auto;margin-top:24px}
   .stats{grid-template-columns:1fr;gap:24px}
+  .facts{grid-template-columns:1fr;gap:18px;margin-bottom:32px}
+  .ba{gap:12px}
+  .note,.example{padding:24px}
+  .ab{min-width:640px}
+  table:not(.ab),table:not(.ab) :is(tbody,tr,th,td){display:block;width:auto!important}
+  table:not(.ab) thead{display:none}
+  table:not(.ab) tr{padding:16px 0;border-bottom:1px solid var(--line)}
+  table:not(.ab) :is(th,td){padding:0 0 8px;border:0}
+  table:not(.ab) td::before{content:attr(data-label) ': ';font-weight:600;color:var(--ink)}
   .stats div{font-size:19.2px}
   .stats strong{font-size:27.2px}
   .more>div{flex-direction:column;align-items:center}
