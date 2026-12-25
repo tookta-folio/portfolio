@@ -79,7 +79,7 @@ const phases = $$('.band');
 const topButton = $('.top');
 const toggle = bar && $('button', bar);
 const update = () => {
-  topButton.classList.toggle('show', scrollY > innerHeight);
+  if (topButton) topButton.classList.toggle('show', scrollY > 1200);
   if (!bar) return;
   const tops = phases.map(phase => phase.getBoundingClientRect().top);
   const step = Math.min(tops.filter(top => top < 160).length, 6);
@@ -95,6 +95,12 @@ if (bar) {
     toggle.setAttribute('aria-expanded', toggle.getAttribute('aria-expanded') !== 'true');
   });
   $$('a', bar).forEach(a => a.addEventListener('click', () => toggle.setAttribute('aria-expanded', 'false')));
+}
+if (topButton) {
+  topButton.addEventListener('click', event => {
+    event.preventDefault();
+    scrollTo({ top: 0 });
+  });
 }
 addEventListener('scroll', update, { passive: true });
 addEventListener('resize', update);
