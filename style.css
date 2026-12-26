@@ -183,6 +183,8 @@ th,td{padding:16px 24px 16px 0;border-bottom:1px solid var(--line);vertical-alig
 thead th{font:500 16px/1.4 var(--head);color:var(--ink);border-color:#000}
 tbody th{width:22%;font-weight:600;color:var(--ink)}
 table:not(.ab):not(.ut) td{width:39%}
+.ab .key{color:var(--ink);white-space:nowrap}
+.ab .key small{display:block;font-size:13px;color:var(--text)}
 .ut td:nth-child(2){white-space:nowrap}
 @media(min-width:641px){
   .seg td:nth-child(2){width:24%!important}
@@ -278,12 +280,17 @@ p+.gallery{margin-top:40px}
   .ba{gap:12px}
   .compare{grid-template-columns:1fr;gap:32px}
   .note,.example{padding:24px}
-  .ab{min-width:640px}
-  table:not(.ab),table:not(.ab) :is(tbody,tr,th,td){display:block;width:auto!important}
-  table:not(.ab) thead{display:none}
-  table:not(.ab) tr{padding:16px 0;border-bottom:1px solid var(--line)}
-  table:not(.ab) :is(th,td){padding:0 0 8px;border:0}
-  table:not(.ab) td::before{content:attr(data-label) ': ';font-weight:600;color:var(--ink)}
+  table,table :is(tbody,tr,th,td){display:block;width:auto!important}
+  table thead{display:none}
+  table tr{padding:16px 0;border-bottom:1px solid var(--line)}
+  table :is(th,td){padding:0 0 8px;border:0}
+  table td::before{content:attr(data-label) ': ';font-weight:600;color:var(--ink)}
+  .ab tbody tr{display:flex;flex-direction:column}
+  .ab tbody th{order:-1}
+  .ab td:empty{display:none}
+  .ab .key{color:var(--text);white-space:normal}
+  .ab .key small{display:inline;font-size:inherit}
+  .ab .key small::before{content:" · "}
   .stats div{font-size:19.2px}
   .stats strong{font-size:27.2px}
   .more>div{flex-direction:column;align-items:center}
