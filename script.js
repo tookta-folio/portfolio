@@ -39,7 +39,7 @@ $$('.gallery').forEach(gallery => {
   const slides = $('.slides', gallery);
   const dots = $('.dots', gallery);
   const count = slides.children.length;
-  const current = () => Math.round(slides.scrollLeft / slides.clientWidth);
+  const current = () => Math.round(slides.scrollLeft / slides.clientWidth) || 0;
   const go = i => slides.scrollTo({ left: ((i + count) % count) * slides.clientWidth, behavior: 'smooth' });
 
   for (let i = 0; i < count; i++) {
@@ -49,7 +49,13 @@ $$('.gallery').forEach(gallery => {
     dot.addEventListener('click', () => go(i));
     dots.append(dot);
   }
-  const mark = () => [...dots.children].forEach((dot, i) => dot.classList.toggle('on', i === current()));
+  const mark = () => {
+    [...dots.children].forEach((dot, i) => dot.classList.toggle('on', i === current()));
+    // On phones, slides with text differ a lot in height: fit the current one.
+    if (gallery.classList.contains('wide')) {
+      slides.style.height = innerWidth <= 640 ? `${slides.children[current()].offsetHeight}px` : '';
+    }
+  };
   $('.prev', gallery).addEventListener('click', () => go(current() - 1));
   $('.next', gallery).addEventListener('click', () => go(current() + 1));
   slides.addEventListener('keydown', event => {
@@ -57,6 +63,8 @@ $$('.gallery').forEach(gallery => {
     if (step) { event.preventDefault(); go(current() + step); }
   });
   slides.addEventListener('scroll', mark, { passive: true });
+  addEventListener('resize', mark);
+  gallery.closest('details')?.addEventListener('toggle', mark);
   mark();
 });
 
@@ -78,12 +86,13 @@ const bar = $('.stepbar');
 const phases = $$('.band');
 const topButton = $('.top');
 const toggle = bar && $('button', bar);
+const steps = bar ? $$('li', bar).length : 0;
 const update = () => {
   if (topButton) topButton.classList.toggle('show', scrollY > 1200);
   if (!bar) return;
   const tops = phases.map(phase => phase.getBoundingClientRect().top);
-  const step = Math.min(tops.filter(top => top < 160).length, 6);
-  bar.hidden = tops[0] > 0 || tops[6] < 108;
+  const step = Math.min(tops.filter(top => top < 160).length, steps);
+  bar.hidden = tops[0] > 0 || tops[steps] < 108;
   $$('li', bar).forEach((li, i) => li.classList.toggle('on', i < step));
   if (step) {
     $('b', toggle).textContent = step;

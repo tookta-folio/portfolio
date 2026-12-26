@@ -203,13 +203,38 @@ table:not(.ab):not(.ut) td{width:39%}
 details{margin-top:24px}
 summary{padding:12px 0;color:var(--ink);font-weight:600;cursor:pointer}
 details h4{margin-top:32px}
-p+figure,figure+h4{margin-top:32px}
+p+figure,figure+h4,details figure{margin-top:24px}
 p+.gallery{margin-top:40px}
+
+details .gallery{margin-top:24px}
+.folds{margin-top:32px;border-bottom:1px solid var(--line)}
+.folds details{margin:0;border-top:1px solid var(--line)}
+.folds summary{padding:18px 0}
+.folds details[open]{padding-bottom:16px}
+
+/* Slides with real text beside the picture */
+.gallery.wide{width:100%}
+.wide .slides{align-items:flex-start;overflow-y:hidden}
+.wide .arrow{align-self:start;margin-top:260px}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:center;display:grid;grid-template-columns:5fr 6fr;gap:48px;align-items:start}
+.slide h4{margin-bottom:20px}
+.slide .zoom{flex:none;scroll-snap-align:none}
+.slide.one .zoom{width:48%;margin-inline:auto}
+.pairs{margin:0;padding:0;list-style:none;counter-reset:n}
+.pairs li{position:relative;counter-increment:n;padding-left:42px;margin:0 0 18px}
+.pairs li::before{content:counter(n);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:#9fdb9b;color:#24402a;font:600 14px/26px var(--body);text-align:center}
+.pairs strong{color:var(--ink)}
+.gallery .pairs p{text-align:left;margin:2px 0 0;font-size:16px;line-height:1.5}
+.pairs b{font-weight:600;color:var(--ink);margin-right:4px}
 
 /* One-off gaps, measured from the original design */
 @media(min-width:1001px){[style*="--gap"]{margin-top:var(--gap)!important}}
 @media(max-width:1000px){
   .wrap{width:calc(100% - 96px)}
+  .stepbar ol{margin-inline:0}
+  .stepbar a{font-size:14px}
+  .gallery.wide{gap:0 16px}
+  .slide{gap:24px}
   main .row{display:block}
   main .row>*+*{margin-top:24px}
   .intro h1,.hero h1{font-size:46px}
@@ -274,6 +299,7 @@ p+.gallery{margin-top:40px}
   .proto .frame{aspect-ratio:343/400}
   .gallery{display:block}
   .arrow{display:none}
+  .slide{grid-template-columns:1fr;gap:24px;padding-right:1px}
   .dots{width:max-content;margin-inline:auto;margin-top:24px}
   .stats{grid-template-columns:1fr;gap:24px}
   .facts{grid-template-columns:1fr;gap:18px;margin-bottom:32px}
