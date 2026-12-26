@@ -184,6 +184,12 @@ thead th{font:500 16px/1.4 var(--head);color:var(--ink);border-color:#000}
 tbody th{width:22%;font-weight:600;color:var(--ink)}
 table:not(.ab):not(.ut) td{width:39%}
 .ut td:nth-child(2){white-space:nowrap}
+@media(min-width:641px){
+  .seg td:nth-child(2){width:24%!important}
+  .seg td:nth-child(3){width:35%!important}
+  .seg td:nth-child(4){width:19%!important}
+}
+.scroll+.gallery{margin-top:48px}
 .fb :is(th,td){width:50%!important}
 .compare{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin:32px 0}
 .compare .frame{aspect-ratio:570/700}
