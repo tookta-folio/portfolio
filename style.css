@@ -207,10 +207,6 @@ p+figure,figure+h4,details figure{margin-top:24px}
 p+.gallery{margin-top:40px}
 
 details .gallery{margin-top:24px}
-.folds{margin-top:32px;border-bottom:1px solid var(--line)}
-.folds details{margin:0;border-top:1px solid var(--line)}
-.folds summary{padding:18px 0}
-.folds details[open]{padding-bottom:16px}
 
 /* Slides with real text beside the picture */
 .gallery.wide{width:100%}
