@@ -259,17 +259,13 @@
 </section>
 <section class="wrap">
 <div class="row">
-<div class="c1 s5">
+<div class="c1 s6">
 <h3>Clickable prototype</h3>
-<p>We used this prototype in the usability test. Try the photo shortcuts, the inspection banner and the loan calculator.</p>
-<h4>Design system</h4>
-<p>We moved the design system from single components to Atomic Design and design tokens. This made changes faster and gave developers one shared language.</p>
+<p>We built a clickable prototype so people could try the design in the usability test. <a href="#usability-test">You can try it in the next section.</a></p>
 </div>
 <div class="c7 s6">
-<figure class="proto">
-  <div class="frame" data-embed="https://embed.figma.com/proto/YzgvRz6YytBAqhmN6EIyG7/B2C---CDP-UI-Design?node-id=3709-32332&amp;starting-point-node-id=3709-32332&amp;page-id=1-17&amp;scaling=scale-down&amp;content-scaling=fixed&amp;embed-host=share"><img src="images/prototype-new.webp" width="504" height="1020" loading="lazy" alt="Redesigned Car Detail Page prototype on a phone"></div>
-  <figcaption>Clickable Prototype ready for Usability Testing</figcaption>
-</figure>
+<h3>Design system</h3>
+<p>We moved the design system from single components to Atomic Design and design tokens. This made changes faster and gave developers one shared language.</p>
 </div>
 </div>
 </section>
@@ -316,12 +312,23 @@
 <p>Average satisfaction was 80% across 10 survey questions. With 7 people, these scores show direction and are not proof.</p>
 </section>
 <section class="wrap">
-<h3>What I would change next</h3>
-<p>Clarity and clickability scored lowest, so that is where I would start. This is a proposal based on the test findings. It has not been shipped or tested.</p>
-<figure><button class="zoom" type="button" aria-label="Enlarge: Current design beside the proposed next iteration"><img src="images/next-iteration.webp" width="1950" height="1230" loading="lazy" alt="Current design beside a proposal with five labelled shortcuts and a Book free test drive button"></button></figure>
-<div class="scroll" tabindex="0" role="region" aria-label="Finding table"><table class=""><thead><tr><th scope="col">Finding</th><th scope="col">Options I weighed</th><th scope="col">Proposal and reason</th></tr></thead><tbody>
-<tr><th scope="row">1. Quick links need clearer labels</th><td data-label="Options I weighed">Longer scrolling tabs, a menu, or five fixed shortcuts</td><td data-label="Proposal and reason">Five fixed shortcuts with icons and one-word labels, so nothing is cut off</td></tr>
-<tr><th scope="row">2. Buttons were confusing</th><td data-label="Options I weighed">Keep “I’m interested” with a hint, or name the action</td><td data-label="Proposal and reason">“Book free test drive” with the next step below it, so users know what happens after they tap</td></tr>
+<h3>From original to new design</h3>
+<p>We used the feedback to refine the design before handoff. Both prototypes are clickable.</p>
+<div class="compare">
+<figure class="proto">
+  <div class="frame" data-embed="https://embed.figma.com/proto/YzgvRz6YytBAqhmN6EIyG7/B2C---CDP-UI-Design?node-id=3497-12674&amp;starting-point-node-id=3497-12674&amp;page-id=1-17&amp;scaling=scale-down&amp;content-scaling=fixed&amp;embed-host=share"><img src="images/prototype-old.webp" width="504" height="1020" loading="lazy" alt="Original Car Detail Page on a phone"></div>
+  <figcaption>Original design</figcaption>
+</figure>
+<figure class="proto">
+  <div class="frame" data-embed="https://embed.figma.com/proto/YzgvRz6YytBAqhmN6EIyG7/B2C---CDP-UI-Design?node-id=3709-32332&amp;starting-point-node-id=3709-32332&amp;page-id=1-17&amp;scaling=scale-down&amp;content-scaling=fixed&amp;embed-host=share"><img src="images/prototype-new.webp" width="504" height="1020" loading="lazy" alt="Redesigned Car Detail Page prototype on a phone"></div>
+  <figcaption>New design, after testing</figcaption>
+</figure>
+</div>
+<div class="scroll" tabindex="0" role="region" aria-label="Feedback table"><table class="fb"><thead><tr><th scope="col">What testers said</th><th scope="col">In the new design</th></tr></thead><tbody>
+<tr><th scope="row">Links and buttons needed to be clearer</th><td data-label="In the new design">A bar with section names stays on screen while you scroll</td></tr>
+<tr><th scope="row">Wanted clearer guidance on where to tap</th><td data-label="In the new design">Photo shortcuts are labelled 360°, Exterior and Interior</td></tr>
+<tr><th scope="row">Wanted more reliable information</th><td data-label="In the new design">Inspection results, with passed and imperfection counts, are on the first screen</td></tr>
+<tr><th scope="row">Wanted a better way to compare cars</th><td data-label="In the new design">Similar cars sit side by side with price, mileage and highlights</td></tr>
 </tbody></table></div>
 </section>
 <h2 class="band" id="dev-handoff">Dev Handoff</h2>
@@ -351,12 +358,12 @@
 <tr><th scope="row">Car page views</th><td data-label="Original">37,492</td><td data-label="New design">17,750</td><td data-label="Change"></td><td data-label="How sure are we?"></td></tr>
 <tr><th scope="row">View to booking started</th><td data-label="Original">924 (2.46%)</td><td data-label="New design">516 (2.91%)</td><td data-label="Change">+18%</td><td data-label="How sure are we?">Strong (p ≈ 0.002)</td></tr>
 <tr><th scope="row">View to booking confirmed</th><td data-label="Original">260 (0.69%)</td><td data-label="New design">151 (0.85%)</td><td data-label="Change">+23%</td><td data-label="How sure are we?">Moderate (p ≈ 0.04)</td></tr>
-<tr><th scope="row">View to test drive</th><td data-label="Original">45 (0.12%)</td><td data-label="New design">31 (0.17%)</td><td data-label="Change">+46%</td><td data-label="How sure are we?">Not conclusive yet (p ≈ 0.11)</td></tr>
+<tr><th scope="row">View to test drive</th><td data-label="Original">45 (0.12%)</td><td data-label="New design">31 (0.17%)</td><td data-label="Change">+46%</td><td data-label="How sure are we?">Not conclusive (p ≈ 0.11)</td></tr>
 <tr><th scope="row">View to wishlist</th><td data-label="Original">4,803 (12.81%)</td><td data-label="New design">1,638 (9.23%)</td><td data-label="Change">−28%</td><td data-label="How sure are we?">Strong, and in the wrong direction</td></tr>
 </tbody></table></div>
 <p class="small">p-values come from a two-proportion test on the totals above. They were added for this case study.</p>
 <aside class="note"><h4>What went down</h4>
-<p>Fewer people saved cars to their wishlist. The test does not tell us why. One idea to check is that some people went straight to booking instead of saving. In the next test I would track wishlist from day one and ask users about it.</p></aside>
+<p>Fewer people saved cars to their wishlist. The test does not tell us why. One idea to check is that some people went straight to booking instead of saving. In another test I would track wishlist from day one and ask users about it.</p></aside>
 </section>
 <section class="wrap">
 <h3>How people used each section</h3>
@@ -384,10 +391,10 @@
 <li><strong>Choose the main metric early.</strong> Test drives were too few for a quick answer. Started bookings gave a clearer one.</li></ul>
 </div>
 <div class="c7 s6">
-<h3>Where it stands</h3>
-<ul class="spaced"><li><strong>27 December 2023:</strong> after the first results, we moved the test from 30% to 50% of app traffic.</li>
-<li><strong>The rule for full rollout:</strong> two more weeks of data with a conclusive result.</li>
-<li><strong>What I would do next:</strong> test the clearer shortcuts and button, and find out why wishlist use fell.</li></ul>
+<h3>How it ended</h3>
+<ul class="spaced"><li><strong>December 2023:</strong> after the first results, we moved the test from 30% to 50% of app traffic.</li>
+<li><strong>What happened next:</strong> the design did not reach full rollout. The team moved to other projects, and CARS24 Thailand closed in April 2024.</li>
+<li><strong>What I would have done next:</strong> run the test until test drives gave a clear answer, and find out why wishlist use fell.</li></ul>
 </div>
 </div>
 </section>

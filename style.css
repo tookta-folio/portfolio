@@ -184,6 +184,10 @@ thead th{font:500 16px/1.4 var(--head);color:var(--ink);border-color:#000}
 tbody th{width:22%;font-weight:600;color:var(--ink)}
 table:not(.ab):not(.ut) td{width:39%}
 .ut td:nth-child(2){white-space:nowrap}
+.fb :is(th,td){width:50%!important}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin:32px 0}
+.compare .frame{aspect-ratio:570/700}
+.compare figcaption{font-style:normal;font-weight:600;font-size:16px;color:var(--ink);margin-top:0}
 .note{margin-top:32px;padding:32px;border-radius:12px;background:var(--lilac);color:#444}
 .note h4,.example h4{margin-bottom:12px}
 .example{margin-top:32px;padding:32px;border:1px solid var(--line);border-radius:12px}
@@ -266,6 +270,7 @@ p+.gallery{margin-top:40px}
   .stats{grid-template-columns:1fr;gap:24px}
   .facts{grid-template-columns:1fr;gap:18px;margin-bottom:32px}
   .ba{gap:12px}
+  .compare{grid-template-columns:1fr;gap:32px}
   .note,.example{padding:24px}
   .ab{min-width:640px}
   table:not(.ab),table:not(.ab) :is(tbody,tr,th,td){display:block;width:auto!important}
